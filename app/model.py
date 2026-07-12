@@ -1,18 +1,3 @@
-"""
-Modèle de Machine Learning pour l'analyse de sentiments.
-
-Approche :
-- Chaque tweet annoté possède deux colonnes binaires `positive` / `negative`.
-  On en dérive une étiquette à 3 classes : "positive", "negative", "neutral"
-  (ni positive ni negative = neutre).
-- Un TfidfVectorizer transforme le texte en features numériques.
-- Une LogisticRegression (multinomiale) est entraînée sur ces 3 classes.
-- Le score retourné par l'API (entre -1 et 1) est calculé comme :
-      score = P(positive) - P(negative)
-  ce qui donne un score continu cohérent avec le besoin fonctionnel n°1,
-  tout en gardant deux sorties binaires exploitables séparément pour les
-  deux matrices de confusion demandées (positive vs negative).
-"""
 import os
 import joblib
 import numpy as np

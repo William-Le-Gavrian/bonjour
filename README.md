@@ -218,9 +218,6 @@ Ce script :
 - calcule précision, rappel et F1-score par classe (`reports/metrics.json`
   et `reports/classification_report.txt`).
 
-Le rapport d'évaluation complet (matrices, analyse, recommandations) se
-trouve dans **`reports/rapport_evaluation.pdf`**.
-
 ## Structure du projet
 
 ```
